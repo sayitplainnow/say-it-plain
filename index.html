@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#fff3d6" />
+    <meta
+      name="description"
+      content="Say It Plain – AI drafts. I make it true. The Make-It-True Edit checks claims, numbers, dates, names, and citations, $49 starter. SOP Template Pack $29. Résumé Rescue $150–$600."
+    />
+    <meta property="og:title" content="Say It Plain – AI drafts. I make it true." />
+    <meta
+      property="og:description"
+      content="Technical language, said plain. Send the AI draft. Get back a clean copy and a flagged copy, with invented details removed and every claim checked or flagged."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:," />
+    <title>Say It Plain – AI drafts. I make it true.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Say It Plain",
+        "slogan": "AI drafts. I make it true. Technical language, said plain.",
+        "telephone": "+1-410-701-0133",
+        "email": "v@sayitplainnow.com",
+        "description": "Editing and proofreading with plain language focus, including verification of AI drafts, résumé writing, and SOP templates for small business.",
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "The Make-It-True Edit" },
+            "price": "49",
+            "priceCurrency": "USD",
+            "description": "Starter edit for up to 1,000 words. Regular rate 4 to 6 cents a word."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Product", "name": "SOP Template Pack" },
+            "price": "29",
+            "priceCurrency": "USD",
+            "url": "https://plainvoice6.gumroad.com/l/ogxieh"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Résumé Rescue" },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "150",
+              "maxPrice": "600",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --paper: #fff8e7;
+        --paper-soft: #e7f3e2;
+        --card: #ffffff;
+        --ink: #17332e;
+        --muted: #425c54;
+        --sage: #5f9e73;
+        --sage-pale: #dff0dc;
+        --teal: #12473f;
+        --teal-dark: #0c352e;
+        --gold: #f0a832;
+        --gold-ink: #935500;
+        --gold-tint: #ffc65c;
+        --orange: #ec6414;
+        --orange-hover: #cf520c;
+        --orange-ink: #b84a08;
+        --line: #cfe3cb;
+        --line-soft: #e2efe0;
+        --shadow: 0 18px 45px rgba(18, 71, 63, 0.13);
+        --radius: 20px;
+        --sans: "Aptos", "Calibri", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-padding-top: 96px; }
+      @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+      body {
+        margin: 0; background: var(--paper); color: var(--ink);
+        font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        -webkit-font-smoothing: antialiased;
+      }
+      ::selection { background: var(--sage-pale); }
+      a { color: var(--teal); text-underline-offset: 3px; }
+      a:hover { color: var(--gold-ink); }
+      :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+      button, input, summary { font-family: var(--sans); }
+      h1, h2, h3 { color: var(--teal); line-height: 1.12; letter-spacing: -0.025em; }
+      h2 { margin: 0 0 14px; font-size: clamp(2rem, 4.6vw, 3rem); font-weight: 750; }
+      h3 { margin: 0 0 10px; font-size: 1.35rem; font-weight: 730; }
+      p { margin: 0 0 16px; }
+      section { padding-block: clamp(56px, 8vw, 92px); }
+      .wrap { width: min(1140px, 100% - 40px); margin-inline: auto; }
+      .lede { max-width: 46rem; color: var(--muted); font-size: 1.15rem; }
+      .eyebrow {
+        display: flex; align-items: center; gap: 12px; margin: 0 0 14px;
+        color: var(--gold-ink); font-size: 0.84rem; font-weight: 820;
+        letter-spacing: 0.13em; text-transform: uppercase;
+      }
+      .eyebrow::after { content: ""; width: 44px; height: 2px; background: var(--gold); flex: 0 0 auto; }
+      .skip-link {
+        position: absolute; left: 16px; top: -80px; z-index: 60;
+        background: var(--teal); color: #fff; padding: 12px 18px;
+        border-radius: 0 0 12px 12px; font-weight: 700;
+      }
+      .skip-link:focus { top: 0; color: #fff; }
+      .paren { color: var(--orange); font-family: Georgia, "Times New Roman", serif; font-weight: 700; line-height: 1; }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 13px 24px; border: 2px solid transparent;
+        border-radius: 999px; font: inherit; font-weight: 790; line-height: 1.2;
+        text-align: center; text-decoration: none; cursor: pointer;
+        transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+      }
+      .btn-order { background: var(--orange); color: #fff; box-shadow: 0 10px 24px rgba(18, 71, 63, 0.22); }
+      .btn-order:hover { background: var(--orange-hover); color: #fff; }
+      .btn-quiet { border-color: var(--teal); background: transparent; color: var(--teal); }
+      .btn-quiet:hover { background: var(--sage-pale); color: var(--teal); }
+      .btn-light { border-color: var(--teal); background: var(--card); color: var(--teal); }
+      .btn-light:hover { background: var(--sage-pale); color: var(--teal-dark); }
+      .btn-teal { background: var(--teal); color: #fff; }
+      .btn-teal:hover { background: var(--teal-dark); color: #fff; }
+
+      /* Header */
+      .site-header { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 3px solid var(--gold); }
+      .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 68px; padding-block: 8px; }
+      .wordmark {
+        display: inline-flex; align-items: center; gap: 9px; min-height: 44px;
+        color: var(--teal); font-size: 1.3rem; font-weight: 830;
+        letter-spacing: -0.02em; text-decoration: none; white-space: nowrap;
+      }
+      .wordmark .paren { font-size: 1.35em; }
+      .site-nav { display: flex; align-items: center; gap: 2px; }
+      .site-nav a {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px;
+        border-radius: 999px; color: var(--teal); font-weight: 670; text-decoration: none;
+      }
+      .site-nav a:hover { background: var(--sage-pale); color: var(--teal-dark); }
+      .nav-call {
+        display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+        padding: 8px 16px; border-radius: 999px; background: var(--card);
+        border: 2px solid var(--sage); color: var(--teal); font-weight: 820;
+        text-decoration: none; white-space: nowrap;
+      }
+      .nav-call:hover { background: var(--gold-tint); border-color: var(--gold); color: var(--teal-dark); }
+
+      /* Hero */
+      .hero { border-bottom: 6px solid var(--gold); padding-top: clamp(42px, 6vw, 72px); padding-bottom: clamp(44px, 6vw, 68px); overflow: hidden; }
+      .hero-wrap { position: relative; padding-inline: clamp(36px, 6vw, 76px); }
+      .hero-wrap::before, .hero-wrap::after {
+        position: absolute; top: 46%; transform: translateY(-50%);
+        color: var(--gold); font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(240px, 29vw, 430px); line-height: 1; pointer-events: none;
+      }
+      .hero-wrap::before { content: "("; left: 0; }
+      .hero-wrap::after { content: ")"; right: 0; }
+      .hero-grid, .trust-strip { position: relative; z-index: 1; }
+      .hero-grid { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(300px, 0.78fr); gap: clamp(30px, 5vw, 64px); align-items: center; }
+      .hero .eyebrow { font-size: 1rem; letter-spacing: 0.04em; text-transform: none; }
+      .hero .eyebrow::after { display: none; }
+      .hero h1 { margin: 0 0 20px; font-size: clamp(2.9rem, 7.6vw, 5.1rem); font-weight: 790; line-height: 1.03; }
+      .hero h1 .true { color: #bf5700; }
+      .hero-copy { max-width: 38rem; color: var(--muted); font-size: 1.16rem; }
+      .hero-copy strong { color: var(--teal); }
+      .doors-label { margin: 26px 0 10px; font-weight: 770; color: var(--teal); }
+      .doors { display: flex; flex-wrap: wrap; gap: 9px; margin: 0 0 30px; padding: 0; list-style: none; }
+      .doors a {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 9px 17px;
+        border: 1.5px solid var(--sage); border-radius: 999px; background: var(--card);
+        color: var(--teal); font-weight: 730; text-decoration: none;
+      }
+      .doors a:hover { border-color: var(--gold); background: var(--sage-pale); color: var(--teal-dark); }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .hero-note { margin: 16px 0 0; color: var(--muted); font-size: 0.98rem; }
+      .check-panel {
+        background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--sage);
+        border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(24px, 4vw, 34px);
+      }
+      .check-panel h2 { font-size: 1.5rem; margin-bottom: 6px; }
+      .check-panel > p { color: var(--muted); }
+      .check-list { margin: 14px 0 0; padding: 0; list-style: none; }
+      .check-list li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line-soft); }
+      .tick {
+        flex: 0 0 auto; display: grid; place-items: center; width: 26px; height: 26px;
+        margin-top: 2px; border-radius: 50%; background: var(--sage-pale); color: var(--teal); font-weight: 850;
+      }
+      .check-panel-foot { margin: 16px 0 0; padding-top: 16px; border-top: 2px solid var(--gold); color: var(--teal); font-weight: 770; }
+      .trust-strip {
+        margin-top: clamp(36px, 5vw, 54px); background: var(--card); border: 1px solid var(--line);
+        border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 26px;
+      }
+      .trust-strip ul { display: flex; flex-wrap: wrap; gap: 10px 36px; margin: 0; padding: 0; list-style: none; }
+      .trust-strip li { color: var(--muted); }
+      .trust-strip strong { color: var(--orange-ink); font-size: 1.12rem; }
+
+      /* Services */
+      .services { background: var(--paper-soft); }
+      .offer-grid { display: grid; grid-template-columns: 1.28fr 1fr 1fr; gap: 22px; margin-top: 38px; align-items: stretch; }
+      .offer {
+        display: flex; flex-direction: column; background: var(--card);
+        border: 1px solid var(--line); border-radius: 24px; padding: clamp(26px, 3.4vw, 38px);
+      }
+      .offer-featured { background: var(--teal); border-color: var(--teal); box-shadow: var(--shadow); color: #e3efe2; }
+      .offer-featured h3 { color: #fff; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+      .offer h3 { font-size: 1.55rem; }
+      .offer-tag {
+        align-self: flex-start; padding: 4px 13px; border-radius: 999px; margin-bottom: 16px;
+        background: var(--gold); color: var(--teal-dark); font-size: 0.8rem; font-weight: 830;
+        letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
+      }
+      .offer-tag-quiet { background: var(--sage-pale); color: var(--teal); }
+      .offer-lead { font-size: 1.12rem; font-weight: 780; color: var(--gold-ink); margin-bottom: 10px; }
+      .offer-featured .offer-lead { color: var(--gold-tint); }
+      .offer-copy { color: var(--muted); }
+      .offer-featured .offer-copy { color: #d7e5da; }
+      .offer ul { margin: 6px 0 22px; padding: 0; list-style: none; }
+      .offer li { position: relative; padding: 6px 0 6px 26px; color: var(--muted); }
+      .offer-featured li { color: #d7e5da; }
+      .offer li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 14px; height: 3px; border-radius: 2px; background: var(--gold); }
+      .offer li strong { color: var(--teal); }
+      .offer-featured li strong { color: #fff; }
+      .offer-price { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); }
+      .offer-featured .offer-price { border-top-color: rgba(255, 248, 231, 0.3); }
+      .price-big { display: block; color: var(--orange-ink); font-size: 2rem; font-weight: 850; letter-spacing: -0.03em; line-height: 1.1; }
+      .offer-featured .price-big { color: var(--gold-tint); }
+      .price-detail { display: block; margin: 4px 0 18px; color: var(--muted); font-size: 0.98rem; }
+      .offer-featured .price-detail { color: #d7e5da; }
+      .offer .btn { width: 100%; }
+      .services-note { margin: 26px 0 0; color: var(--muted); text-align: center; }
+      .services-note strong { color: var(--teal); }
+
+      /* Estimator */
+      .estimator {
+        margin-top: 34px; background: var(--card); border: 1px solid var(--line);
+        border-top: 6px solid var(--gold); border-radius: 24px; box-shadow: var(--shadow);
+        padding: clamp(24px, 4vw, 38px);
+      }
+      .estimator-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr); gap: clamp(24px, 5vw, 52px); align-items: center; }
+      .field-label { display: block; margin: 18px 0 10px; color: var(--teal); font-weight: 790; }
+      .segmented { display: flex; flex-wrap: wrap; gap: 9px; }
+      .segmented label {
+        position: relative; display: inline-flex; align-items: center; min-height: 48px;
+        padding: 10px 18px; border: 1.5px solid var(--sage); border-radius: 999px;
+        background: var(--paper); color: var(--teal); font-weight: 750; cursor: pointer;
+      }
+      .segmented input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+      .segmented label:has(input:checked) { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .segmented label:has(input:focus-visible) { outline: 3px solid var(--teal); outline-offset: 3px; }
+      .word-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+      .word-row input[type="number"] {
+        width: 140px; min-height: 52px; padding: 10px 14px; border: 1.5px solid var(--sage);
+        border-radius: 12px; background: #fff; color: var(--ink); font: inherit; font-size: 1.15rem; font-weight: 760;
+      }
+      .word-row input[type="range"] { flex: 1 1 180px; min-height: 44px; accent-color: var(--teal); }
+      .estimate-result { text-align: center; padding: 26px 20px; border-radius: var(--radius); background: var(--sage-pale); }
+      .estimate-label { margin: 0; color: var(--teal); font-weight: 810; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.82rem; }
+      .estimate-amount { margin: 6px 0; color: var(--orange-ink); font-size: clamp(2.1rem, 5vw, 3rem); font-weight: 850; line-height: 1.05; letter-spacing: -0.03em; }
+      .estimate-note { margin: 0 0 18px; color: var(--muted); }
+
+      /* Proof */
+      .proof-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(290px, 0.88fr); gap: clamp(28px, 5vw, 54px); align-items: start; margin-top: 34px; }
+      .sample-tag {
+        display: inline-block; padding: 4px 12px; border: 1.5px solid var(--gold); border-radius: 999px;
+        color: var(--gold-ink); font-size: 0.8rem; font-weight: 830; letter-spacing: 0.1em;
+        text-transform: uppercase; vertical-align: middle; white-space: nowrap;
+      }
+      .doc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+      .doc-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 14px 0; }
+      .doc-tabs [role="tab"] {
+        min-height: 46px; padding: 10px 16px; border: 1.5px solid var(--line); border-bottom: none;
+        border-radius: 12px 12px 0 0; background: var(--paper-soft); color: var(--muted);
+        font: inherit; font-weight: 760; cursor: pointer;
+      }
+      .doc-tabs [role="tab"][aria-selected="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .doc-body {
+        padding: clamp(24px, 4vw, 36px); border-top: 2px solid var(--teal);
+        background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 35px, rgba(127, 160, 138, 0.22) 35px, rgba(127, 160, 138, 0.22) 36px);
+      }
+      .doc-body p { font-size: 1.14rem; line-height: 1.75; }
+      .doc-label { margin-bottom: 14px; color: var(--gold-ink); font-size: 0.84rem; font-weight: 830; letter-spacing: 0.12em; text-transform: uppercase; }
+      mark.flag { background: #fbe7bd; color: inherit; padding: 1px 3px; border-bottom: 3px solid var(--gold); border-radius: 3px; }
+      mark.fixed { background: var(--sage-pale); color: inherit; padding: 1px 3px; border-bottom: 3px solid var(--sage); border-radius: 3px; }
+      .flag-num {
+        display: inline-grid; place-items: center; width: 20px; height: 20px; margin-left: 3px;
+        border-radius: 50%; background: var(--teal); color: #fff; font-size: 0.72rem; font-weight: 850; vertical-align: super;
+      }
+      .catches { margin: 0; padding: 0; list-style: none; }
+      .catches li { position: relative; padding: 16px 0 16px 52px; border-top: 1px solid var(--line); }
+      .catches li:first-child { border-top: none; padding-top: 4px; }
+      .catch-num {
+        position: absolute; left: 0; top: 14px; display: grid; place-items: center;
+        width: 36px; height: 36px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 850;
+      }
+      .catches li:first-child .catch-num { top: 2px; }
+      .catches strong { color: var(--teal); }
+      .catches p { margin: 4px 0 0; color: var(--muted); }
+      .proof-note { margin-top: 16px; padding: 16px 18px; border-radius: 14px; background: var(--paper-soft); color: var(--muted); }
+
+      /* Truth Check + How it works */
+      .truth-section { background: var(--paper-soft); }
+      .truth-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(30px, 6vw, 64px); align-items: start; }
+      .truth-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+      .truth-feedback { min-height: 1.6em; margin-top: 12px; color: var(--teal); font-weight: 710; }
+      .truth-card {
+        background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--gold);
+        border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(24px, 4vw, 38px);
+      }
+      .truth-card-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 18px; padding-bottom: 14px; border-bottom: 2px solid var(--teal); }
+      .truth-card-head h3 { margin: 0; font-size: 1.65rem; }
+      .truth-card-head span { color: var(--gold-ink); font-weight: 810; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; }
+      .truth-list { margin: 6px 0 0; padding: 0; list-style: none; }
+      .truth-list li { display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--line-soft); }
+      .truth-box { flex: 0 0 auto; width: 22px; height: 22px; margin-top: 3px; border: 2px solid var(--sage); border-radius: 5px; background: #fff; }
+      .truth-list strong { color: var(--teal); }
+      .truth-card-foot { margin: 16px 0 0; color: var(--muted); }
+      .truth-card-foot strong { color: var(--teal); }
+
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 36px); margin: 36px 0 0; padding: 0; list-style: none; }
+      .steps li { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: var(--radius); padding: 26px; }
+      .step-num { display: block; margin-bottom: 10px; color: var(--gold-ink); font-weight: 860; font-size: 1.15rem; }
+      .step-num .paren { font-size: 1.3em; }
+      .steps p { color: var(--muted); margin: 0; }
+      .audit-line { max-width: 52rem; margin-top: 30px; font-size: 1.14rem; color: var(--muted); }
+      .audit-line strong { color: var(--teal); }
+
+      /* About + FAQ */
+      .about-section { background: var(--paper-soft); }
+      .about-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr); gap: clamp(30px, 6vw, 64px); align-items: start; }
+      .about-line { margin: 0 0 20px; padding-top: 24px; border-top: 3px solid var(--gold); font-size: clamp(1.4rem, 3.2vw, 1.9rem); line-height: 1.45; font-weight: 660; }
+      .about-copy { color: var(--muted); max-width: 40rem; }
+      .about-copy strong { color: var(--teal); }
+      .standards { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--sage); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(24px, 4vw, 34px); }
+      .standards ul { margin: 12px 0 0; padding: 0; list-style: none; }
+      .standards li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line-soft); color: var(--muted); }
+      .standards li strong { color: var(--teal); }
+
+      .faq-list { max-width: 54rem; margin-top: 30px; background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--gold); border-radius: 24px; padding: 8px clamp(20px, 4vw, 36px); box-shadow: var(--shadow); }
+      details { border-bottom: 1px solid var(--line); }
+      details:last-child { border-bottom: none; }
+      summary {
+        display: flex; align-items: center; justify-content: space-between; gap: 18px;
+        min-height: 58px; padding: 15px 4px; color: var(--teal);
+        font-size: 1.12rem; font-weight: 790; cursor: pointer; list-style: none;
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary::after {
+        content: "+"; flex: 0 0 auto; display: grid; place-items: center;
+        width: 34px; height: 34px; border: 1.5px solid var(--sage); border-radius: 50%;
+        font-size: 1.25rem; font-weight: 700;
+      }
+      details[open] summary::after { content: "–"; background: var(--teal); color: #fff; }
+      .faq-answer { max-width: 47rem; padding: 0 44px 22px 4px; color: var(--muted); }
+      .faq-answer strong { color: var(--ink); }
+
+      /* Contact */
+      .contact-band { background: var(--paper-soft); }
+      .contact-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(290px, 0.9fr); gap: clamp(30px, 6vw, 64px); align-items: start; margin-top: 8px; }
+      .order-choices { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+      .order-choice {
+        min-height: 50px; padding: 11px 18px; border: 1.5px solid var(--sage); border-radius: 999px;
+        background: var(--card); color: var(--teal); font: inherit; font-weight: 750; cursor: pointer;
+      }
+      .order-choice:hover { border-color: var(--teal); }
+      .order-choice[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .contact-direct { margin-top: 26px; color: var(--muted); }
+      .contact-direct a { font-weight: 800; overflow-wrap: anywhere; }
+      .order-summary { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--gold); border-radius: 24px; box-shadow: var(--shadow); padding: clamp(24px, 4vw, 34px); }
+      .order-summary > p { color: var(--muted); }
+      .order-selected { color: var(--teal); font-size: 1.35rem; font-weight: 810; line-height: 1.35; }
+      .order-actions { display: grid; gap: 12px; margin-top: 20px; }
+      .order-actions .btn { overflow-wrap: anywhere; }
+
+      /* Footer */
+      footer { background: var(--teal); color: #d7e5da; padding-block: clamp(50px, 8vw, 72px) 38px; }
+      .footer-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(255, 248, 231, 0.25); }
+      .footer-cta h2 { margin: 0 0 8px; color: var(--paper); font-size: clamp(1.9rem, 4.4vw, 2.7rem); }
+      .footer-cta p { margin: 0; }
+      .footer-phone { margin-top: 14px; font-weight: 810; }
+      .footer-phone a { color: var(--gold-tint); overflow-wrap: anywhere; }
+      footer :focus-visible { outline-color: var(--gold); }
+      .footer-inner { padding-top: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; }
+      .footer-brand { color: var(--paper); font-weight: 830; margin: 0; }
+      .footer-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+      .footer-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 10px; color: #d7e5da; font-weight: 660; text-decoration: none; }
+      .footer-nav a:hover { color: var(--gold-tint); }
+
+      @media (max-width: 980px) {
+        .offer-grid { grid-template-columns: 1fr 1fr; }
+        .offer-featured { grid-column: 1 / -1; }
+      }
+      @media (max-width: 900px) {
+        .hero-grid, .proof-grid, .truth-grid, .estimator-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
+        .steps { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 760px) {
+        html { scroll-padding-top: 128px; }
+        .header-inner { flex-wrap: wrap; row-gap: 2px; }
+        .wordmark { order: 1; }
+        .nav-call { order: 2; margin-left: auto; }
+        .site-nav { order: 3; width: 100%; justify-content: space-between; }
+        .site-nav a { padding-inline: 8px; }
+      }
+      @media (max-width: 680px) {
+        .wrap { width: calc(100% - 36px); }
+        .wordmark { font-size: 1.12rem; gap: 6px; }
+        .nav-call { padding-inline: 12px; }
+        .hero-wrap { padding-inline: 32px; }
+        .hero-wrap::before, .hero-wrap::after { font-size: 250px; }
+        .offer-grid { grid-template-columns: 1fr; }
+        .faq-answer { padding-right: 4px; }
+      }
+      @media print {
+        @page { margin: 0.55in; }
+        body { background: #fff; padding-bottom: 0; font-size: 11pt; }
+        .site-header, footer, main > section:not(#truth-check) { display: none !important; }
+        #truth-check { padding: 0; background: #fff; }
+        #truth-check .truth-intro { display: none; }
+        #truth-check .truth-grid { display: block; }
+        .truth-card { box-shadow: none; border: 1.5px solid #12473f; padding: 24px 28px; }
+        .truth-list li { padding: 8px 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top" aria-label="Say It Plain, back to top"><span class="paren" aria-hidden="true">(</span> Say It Plain <span class="paren" aria-hidden="true">)</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#proof">Proof</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="nav-call" href="tel:+14107010133" aria-label="Call or text 410.701.0133"><span class="paren" aria-hidden="true">(</span> Call / Text <span class="paren" aria-hidden="true">)</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top" aria-labelledby="hero-heading">
+        <div class="wrap hero-wrap">
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">AI drafts. I make it true.</p>
+              <h1 id="hero-heading">Technical language,<br /><span class="true">said plain.</span></h1>
+              <p class="hero-copy">
+                You already did the hard part – you got the draft. Now comes the part that keeps
+                people up at night: <strong>can I sign my name to this?</strong> I check every
+                claim against your sources, remove what AI invented, flag what cannot be
+                verified, and give it back in your voice – so an almost-ready draft becomes a
+                document you can stand behind.
+              </p>
+              <p class="doors-label">Bring a:</p>
+              <ul class="doors">
+                <li><a href="#services">Proposal</a></li>
+                <li><a href="#services">Report</a></li>
+                <li><a href="#services">Chapter</a></li>
+                <li><a href="#sop">SOP</a></li>
+                <li><a href="#resume">Résumé</a></li>
+              </ul>
+              <div class="hero-actions">
+                <a class="btn btn-order" href="#contact" data-order="starter">Start with the $49 starter</a>
+                <a class="btn btn-light" href="#proof">See the proof first</a>
+              </div>
+              <p class="hero-note">No judgment about how the draft got here. Prices are on this page – no quote wall to get started.</p>
+            </div>
+
+            <div class="check-panel" aria-labelledby="checked-heading">
+              <h2 id="checked-heading">Checked, not just smoothed</h2>
+              <p>A rewrite can sound better and still be wrong. This is an audit.</p>
+              <ul class="check-list">
+                <li><span class="tick" aria-hidden="true">✓</span><span><strong>Numbers</strong> – traced to a source, or flagged.</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span><strong>Dates and names</strong> – verified, spelled right, current.</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span><strong>Citations</strong> – opened and checked. Invented ones come out.</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span><strong>Claims</strong> – every “every,” “always,” and “guaranteed” earns its place or goes.</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span><strong>Plain language</strong> – clear, accessible, and still yours.</span></li>
+              </ul>
+              <p class="check-panel-foot">You get a clean copy and a flagged copy. Metadata stripped.</p>
+            </div>
+          </div>
+
+          <div class="trust-strip" aria-label="Why Say It Plain">
+            <ul>
+              <li><strong>25+ years</strong> English and journalism</li>
+              <li><strong>$49</strong> starter, up to 1,000 words</li>
+              <li><strong>Two copies back</strong> – clean and flagged</li>
+              <li><strong>Prices upfront</strong> – confirmed before work begins</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="services" id="services" aria-labelledby="services-heading">
+        <div class="wrap">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-heading">Three ways in, one standard: true.</h2>
+          <p class="lede">
+            AI is part of how work gets written now – the forward move is a human check before
+            your name, your business, or your career rides on it. Start where the risk is.
+          </p>
+
+          <div class="offer-grid">
+            <article class="offer offer-featured" id="make-it-true" aria-labelledby="editing-heading">
+              <span class="offer-tag">Start here</span>
+              <h3 id="editing-heading">The Make-It-True Edit</h3>
+              <p class="offer-lead">AI drafts. I make it true. The audit, not a regeneration.</p>
+              <p class="offer-copy">
+                For proposals, reports, chapters, and business or government documents that carry
+                your name. Grammar help is free now. Trust is the scarce thing – and checking is
+                the service.
+              </p>
+              <ul>
+                <li><strong>Every claim checked</strong> against your sources, or flagged.</li>
+                <li><strong>Invented details removed</strong> – never polished over.</li>
+                <li><strong>Plain language, your voice</strong> – no robot phrases.</li>
+                <li><strong>Clean copy plus flagged copy</strong>, metadata stripped.</li>
+              </ul>
+              <div class="offer-price">
+                <span class="price-big">$49 starter</span>
+                <span class="price-detail">Up to 1,000 words, then 4–6¢ a word. Add-on copyediting 3–4¢, proofreading 2–3¢.</span>
+                <a class="btn btn-order" href="#contact" data-order="starter">Start with the $49 starter</a>
+              </div>
+            </article>
+
+            <article class="offer" id="sop" aria-labelledby="sop-heading">
+              <span class="offer-tag offer-tag-quiet">Instant buy – no wait</span>
+              <h3 id="sop-heading">SOPs for Small Business</h3>
+              <p class="offer-lead">Know-how out of one head, into steps anyone can follow.</p>
+              <p class="offer-copy">
+                Standard operating procedures a new hire can actually follow – so the procedure
+                survives a day off, a new hire, and a hard question.
+              </p>
+              <ul>
+                <li><strong>Six templates</strong> – fill in steps, owners, timing.</li>
+                <li><strong>Yours to reuse</strong> – one price, no subscription.</li>
+                <li><strong>Custom SOPs</strong> written from how your business runs, quoted by scope.</li>
+              </ul>
+              <div class="offer-price">
+                <span class="price-big">$29</span>
+                <span class="price-detail">SOP Template Pack, one-time. Instant download.</span>
+                <a class="btn btn-order" href="https://plainvoice6.gumroad.com/l/ogxieh" target="_blank" rel="noopener">Buy the SOP pack – $29</a>
+              </div>
+            </article>
+
+            <article class="offer" id="resume" aria-labelledby="resume-heading">
+              <span class="offer-tag offer-tag-quiet">Your record, your voice</span>
+              <h3 id="resume-heading">Résumé Rescue</h3>
+              <p class="offer-lead">Rescued from the generic draft – and true to your record.</p>
+              <p class="offer-copy">
+                An AI résumé sounds like everybody else, and it will invent a metric with a
+                straight face. Yours gets rebuilt around what you actually did.
+              </p>
+              <ul>
+                <li><strong>Dates, titles, numbers checked</strong> – defensible in the room.</li>
+                <li><strong>Your voice, sharpened</strong> – specific, no stock phrases.</li>
+                <li><strong>$1 template</strong> if you want a low-risk first step.</li>
+              </ul>
+              <div class="offer-price">
+                <span class="price-big">$150–$600</span>
+                <span class="price-detail">Your price inside the range is confirmed before work begins.</span>
+                <a class="btn btn-quiet" href="#contact" data-order="resume">Order Résumé Rescue</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="services-note">
+            The line I hold: I edit and verify <strong>your</strong> work. I do not write a
+            student’s assignment or help anyone fool a detector – that boundary is part of the
+            trust. Ghostwriting, quietly: book-length projects only, the right project, numbers
+            first – ask.
+          </p>
+
+          <div class="estimator" aria-labelledby="estimator-heading">
+            <div class="estimator-grid">
+              <div>
+                <h3 id="estimator-heading">What will my edit cost?</h3>
+                <p class="offer-copy">Pick the edit and your word count. Final price is confirmed before work begins.</p>
+                <span class="field-label" id="service-label">Kind of edit</span>
+                <div class="segmented" role="radiogroup" aria-labelledby="service-label">
+                  <label><input type="radio" name="est-service" value="proof" />Proofreading · 2–3¢</label>
+                  <label><input type="radio" name="est-service" value="copy" />Copyediting · 3–4¢</label>
+                  <label><input type="radio" name="est-service" value="true" checked />Make-It-True · 4–6¢</label>
+                </div>
+                <label class="field-label" for="word-count">Word count</label>
+                <div class="word-row">
+                  <input type="number" id="word-count" min="100" max="50000" step="50" value="1000" inputmode="numeric" />
+                  <input type="range" id="word-range" min="250" max="10000" step="250" value="1000" aria-label="Word count slider" />
+                </div>
+              </div>
+              <div class="estimate-result" aria-live="polite">
+                <p class="estimate-label">Your estimate</p>
+                <p class="estimate-amount" id="estimate-amount">$49</p>
+                <p class="estimate-note" id="estimate-note">The $49 starter covers up to 1,000 words.</p>
+                <a class="btn btn-order" href="#contact" id="estimate-order" data-order="starter">Order this edit</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proof -->
+      <section id="proof" aria-labelledby="proof-heading">
+        <div class="wrap">
+          <p class="eyebrow">Proof before the pitch</p>
+          <h2 id="proof-heading">Watch a confident draft get caught. <span class="sample-tag">Sample</span></h2>
+          <p class="lede">A wrong number, a citation that cannot be found, and a claim with nothing under it – caught in plain sight.</p>
+
+          <div class="proof-grid">
+            <div class="doc">
+              <div class="doc-tabs" role="tablist" aria-label="Sample document views">
+                <button type="button" role="tab" id="tab-draft" aria-controls="panel-draft" aria-selected="false" tabindex="-1">1. AI draft</button>
+                <button type="button" role="tab" id="tab-flagged" aria-controls="panel-flagged" aria-selected="true">2. What I caught</button>
+                <button type="button" role="tab" id="tab-clean" aria-controls="panel-clean" aria-selected="false" tabindex="-1">3. Clean copy</button>
+              </div>
+              <div class="doc-body" role="tabpanel" id="panel-draft" aria-labelledby="tab-draft" hidden>
+                <p class="doc-label">Sample – the AI draft as sent</p>
+                <p>The onboarding program cuts new-hire ramp time by 73% in the first 30 days (Johnson &amp; Lee, 2024). Since 2019, the record shows 12,000 employees across 40 states, and every client renews. The program is guaranteed to pay for itself in one quarter.</p>
+              </div>
+              <div class="doc-body" role="tabpanel" id="panel-flagged" aria-labelledby="tab-flagged">
+                <p class="doc-label">Sample – flagged copy</p>
+                <p>
+                  The onboarding program cuts new-hire ramp time by
+                  <mark class="flag">73% in the first 30 days</mark><span class="flag-num" aria-label="catch 1">1</span>
+                  <mark class="flag">(Johnson &amp; Lee, 2024)</mark><span class="flag-num" aria-label="catch 2">2</span>.
+                  Since 2019, the record shows 12,000 employees across 40 states, and
+                  <mark class="flag">every client renews</mark><span class="flag-num" aria-label="catch 3">3</span>.
+                  The program is <mark class="flag">guaranteed to pay for itself in one quarter</mark><span class="flag-num" aria-label="catch 3, continued">3</span>.
+                </p>
+              </div>
+              <div class="doc-body" role="tabpanel" id="panel-clean" aria-labelledby="tab-clean" hidden>
+                <p class="doc-label">Sample – clean copy, ready to send</p>
+                <p>
+                  The onboarding program cut new-hire ramp time by
+                  <mark class="fixed">18% over 90 days</mark> in the pilot group. Since 2019, the record
+                  shows <mark class="fixed">1,200 employees across 6 states</mark>. Ask for the pilot
+                  summary to see what it shows – and what it does not prove yet.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <h3>Three catches, named plainly</h3>
+              <ol class="catches">
+                <li>
+                  <span class="catch-num" aria-hidden="true">1</span>
+                  <strong>The wrong number.</strong>
+                  <p>The draft says 73% in 30 days. The source says 18% over 90 days. The clean copy uses the source – not the smoother number.</p>
+                </li>
+                <li>
+                  <span class="catch-num" aria-hidden="true">2</span>
+                  <strong>The citation that is not there.</strong>
+                  <p>No source matches “Johnson &amp; Lee, 2024.” It comes out. An invented citation is never polished over.</p>
+                </li>
+                <li>
+                  <span class="catch-num" aria-hidden="true">3</span>
+                  <strong>The claim with nothing under it.</strong>
+                  <p>“Every client renews” and “guaranteed” have no proof, and the headcount is inflated ten times over. Flagged, corrected, or cut.</p>
+                </li>
+              </ol>
+              <p class="proof-note"><strong>Sample only</strong> – invented for this page. Your flagged copy names each catch the same way, next to the line it belongs to.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Truth Check -->
+      <section class="truth-section" id="truth-check" aria-labelledby="truth-heading">
+        <div class="wrap truth-grid">
+          <div class="truth-intro">
+            <p class="eyebrow">Free, keep it</p>
+            <h2 id="truth-heading">The Truth Check</h2>
+            <p class="lede">One page to run on any AI draft before your name goes on it. No email gate – save it, print it, share it.</p>
+            <p>Rather hand it over? The <strong>$49 starter</strong> runs this same check for you on up to 1,000 words.</p>
+            <div class="truth-actions">
+              <button class="btn btn-teal" type="button" id="save-checklist">Save the checklist</button>
+              <button class="btn btn-quiet" type="button" id="copy-checklist">Copy the checklist</button>
+            </div>
+            <p class="truth-feedback" id="truth-feedback" aria-live="polite"></p>
+          </div>
+
+          <article class="truth-card" id="truth-card" aria-labelledby="truth-card-title">
+            <div class="truth-card-head">
+              <h3 id="truth-card-title">Truth Check</h3>
+              <span>Say It Plain – one page</span>
+            </div>
+            <ul class="truth-list" id="truth-list">
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Numbers</strong> – trace every number to a source you can show.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Dates and names</strong> – check each against the record; confirm titles are current.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Citations</strong> – open every one. If you cannot find it, cut it.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Claims</strong> – underline “every,” “always,” “best,” and “guaranteed.” Keep only what you can prove.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Flag the gaps</strong> – mark what cannot be verified. A smooth sentence does not hide it.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Plain-language pass</strong> – one idea a sentence, common words, jargon defined at first use.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>Your voice</strong> – read it aloud. Cut any line you would never say.</span></li>
+              <li><span class="truth-box" aria-hidden="true"></span><span><strong>The signature test</strong> – would you sign your name under every line? If not, it is not ready.</span></li>
+            </ul>
+            <p class="truth-card-foot">Stuck on a line you cannot verify? That is the work. <strong>$49 starter, up to 1,000 words – call or text 410.701.0133.</strong></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section aria-labelledby="how-heading">
+        <div class="wrap">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-heading">From almost-ready to answerable.</h2>
+          <ol class="steps">
+            <li>
+              <span class="step-num"><span class="paren" aria-hidden="true">(</span> 1 <span class="paren" aria-hidden="true">)</span> Send it</span>
+              <h3>Draft plus sources</h3>
+              <p>Call or text first, then send the draft, the sources behind it, who will read it, and where it has to land.</p>
+            </li>
+            <li>
+              <span class="step-num"><span class="paren" aria-hidden="true">(</span> 2 <span class="paren" aria-hidden="true">)</span> I check it</span>
+              <h3>Audit, then edit</h3>
+              <p>Every number, date, name, citation, and claim is checked or flagged – then the plain-language pass, in your voice.</p>
+            </li>
+            <li>
+              <span class="step-num"><span class="paren" aria-hidden="true">(</span> 3 <span class="paren" aria-hidden="true">)</span> You sign it</span>
+              <h3>Clean copy, flagged copy</h3>
+              <p>Both copies back, metadata stripped – ready to send, and able to show your work if anyone asks.</p>
+            </li>
+          </ol>
+          <p class="audit-line">
+            Why not just ask AI to redo it? A second draft is a smoother version of the same
+            unverified claims. <strong>Regeneration rewords. An audit verifies</strong> – against
+            sources, records, and the real world, with a human name on the check so yours can go
+            on the document.
+          </p>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about-section" id="about" aria-labelledby="about-heading">
+        <div class="wrap about-grid">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2 id="about-heading">About Say It Plain</h2>
+            <p class="about-line">More than 25 years of English and journalism experience, with expertise in technical writing, research, and documentation, with a plain language focus.</p>
+            <p class="about-copy">
+              I work with founders, teams, professionals, and authors – anyone whose name, business,
+              or next opportunity rides on the document. The technology changed how drafts get
+              made. It did not change what <strong>true</strong> means, or what it costs when a
+              confident sentence turns out to be invented. I bring the checking, the plain
+              language, and the calm: send the draft you are worried about, and get back one you
+              can defend.
+            </p>
+          </div>
+          <div class="standards" aria-labelledby="standards-heading">
+            <h3 id="standards-heading">The standard, every time</h3>
+            <ul>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Verified or flagged</strong> – nothing smoothed over.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Your voice kept</strong> – plain, specific, human.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Prices upfront</strong> – confirmed before work begins.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Metadata stripped</strong> – the file carries only your name.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="questions" aria-labelledby="faq-heading">
+        <div class="wrap">
+          <p class="eyebrow">Straight answers</p>
+          <h2 id="faq-heading">Questions people actually ask</h2>
+          <div class="faq-list">
+            <details open>
+              <summary>How do I check whether an AI draft made things up?</summary>
+              <div class="faq-answer"><p>Line by line, not by feel. <strong>Trace every number</strong> to a source, <strong>open every citation</strong> – if you cannot find it, cut it – and underline “every,” “always,” and “guaranteed” until each has proof under it. The free <a href="#truth-check">Truth Check</a> walks the list; the $49 starter runs it for you.</p></div>
+            </details>
+            <details>
+              <summary>What do I send, and what do I get back?</summary>
+              <div class="faq-answer"><p>Send the draft, its sources, who will read it, and where it has to land. You get a <strong>clean copy</strong> ready to send and a <strong>flagged copy</strong> showing what was wrong and what changed, metadata stripped.</p></div>
+            </details>
+            <details>
+              <summary>What does a 1,000-word document cost?</summary>
+              <div class="faq-answer"><p><strong>$49 flat</strong> as a Make-It-True starter, then 4–6¢ a word. Proofreading runs $20–$30 and copyediting $30–$40 at that length. The SOP Template Pack is $29 one-time; Résumé Rescue runs $150–$600.</p></div>
+            </details>
+            <details>
+              <summary>Do I need an SOP template for my small business?</summary>
+              <div class="faq-answer"><p>If the know-how lives in one person’s head, new hires keep asking the same questions, or the same mistake keeps costing money – yes. The <strong>$29 pack</strong> gives you six templates to fill in with your steps, owners, and timing.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact-band" id="contact" aria-labelledby="contact-heading">
+        <div class="wrap">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-heading">Pick one. Then call or text.</h2>
+          <p class="lede">That is the whole checkout. I confirm the price before any work begins.</p>
+          <div class="contact-grid">
+            <div>
+              <div class="order-choices" id="order-choices">
+                <button type="button" class="order-choice" data-choice="starter" aria-pressed="true">Make-It-True starter – $49</button>
+                <button type="button" class="order-choice" data-choice="sop" aria-pressed="false">SOP Template Pack – $29</button>
+                <button type="button" class="order-choice" data-choice="resume" aria-pressed="false">Résumé Rescue – $150–$600</button>
+                <button type="button" class="order-choice" data-choice="other" aria-pressed="false">Custom SOPs, editing, or other</button>
+              </div>
+              <p class="contact-direct">
+                Prefer to just talk it through?<br />
+                Call or text <a href="tel:+14107010133">410.701.0133</a> – email
+                <a href="mailto:v@sayitplainnow.com">v@sayitplainnow.com</a>
+              </p>
+            </div>
+            <div class="order-summary">
+              <p>You picked:</p>
+              <p class="order-selected" id="order-selected">The Make-It-True Edit starter – $49 for up to 1,000 words</p>
+              <p id="order-detail">Send the draft and its sources. You get a clean copy and a flagged copy back, metadata stripped.</p>
+              <div class="order-actions">
+                <a class="btn btn-order" id="order-text" href="sms:+14107010133?&amp;body=Hi%20V%2C%20I%20want%20the%20%2449%20Make-It-True%20starter%20for%20up%20to%201%2C000%20words.">Text to order</a>
+                <a class="btn btn-quiet" href="tel:+14107010133">Call to order – 410.701.0133</a>
+                <a class="btn btn-light" href="mailto:v@sayitplainnow.com">Email – v@sayitplainnow.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-cta">
+          <div>
+            <h2>Send me the draft you are scared to send.</h2>
+            <p>AI drafts. I make it true. Technical language, said plain.</p>
+            <p class="footer-phone"><span class="paren" aria-hidden="true">(</span> Call or text <a href="tel:+14107010133">410.701.0133</a> – <a href="mailto:v@sayitplainnow.com">v@sayitplainnow.com</a> <span class="paren" aria-hidden="true">)</span></p>
+          </div>
+          <a class="btn btn-order" href="#contact" data-order="starter">Start with the $49 starter</a>
+        </div>
+        <div class="footer-inner">
+          <p class="footer-brand"><span class="paren" aria-hidden="true">(</span> Say It Plain <span class="paren" aria-hidden="true">)</span> – Technical language, said plain.</p>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="#services">Services</a>
+            <a href="#proof">Proof</a>
+            <a href="#truth-check">Truth Check</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+
+    <script>
+      (function () {
+        "use strict";
+
+        var ORDERS = {
+          starter: {
+            label: "The Make-It-True Edit starter – $49 for up to 1,000 words",
+            detail: "Send the draft and its sources. You get a clean copy and a flagged copy back, metadata stripped.",
+            message: "Hi V, I want the $49 Make-It-True starter for up to 1,000 words."
+          },
+          resume: {
+            label: "Résumé Rescue – $150–$600",
+            detail: "Your price inside the range is confirmed before work begins. Send your current résumé or draft to start.",
+            message: "Hi V, I want Résumé Rescue."
+          },
+          sop: {
+            label: "SOP Template Pack – $29, one-time",
+            detail: "Six templates, yours to reuse. Buy through Gumroad for instant download.",
+            message: "Hi V, I want the $29 SOP Template Pack.",
+            buyUrl: "https://plainvoice6.gumroad.com/l/ogxieh",
+            buyLabel: "Buy the SOP pack – $29"
+          },
+          other: {
+            label: "Custom SOPs, add-on editing, or something else",
+            detail: "Custom SOP writing is quoted by scope. Proofreading 2–3¢, copyediting 3–4¢, Make-It-True 4–6¢ a word. Tell me what you are sending.",
+            message: "Hi V, I want to talk about a project."
+          },
+          editing: {
+            label: "Add-on editing and proofreading – from 2¢ a word",
+            detail: "Proofreading 2–3¢, copyediting 3–4¢, Make-It-True 4–6¢ a word. Send the draft and your word count.",
+            message: "Hi V, I want editing. My document is about ___ words."
+          }
+        };
+
+        var selectedEl = document.getElementById("order-selected");
+        var detailEl = document.getElementById("order-detail");
+        var textEl = document.getElementById("order-text");
+        var choiceButtons = Array.prototype.slice.call(document.querySelectorAll(".order-choice"));
+
+        function setOrder(key, messageOverride) {
+          var order = ORDERS[key] || ORDERS.starter;
+          var message = messageOverride || order.message;
+          selectedEl.textContent = order.label;
+          detailEl.textContent = order.detail;
+          if (order.buyUrl) {
+            textEl.href = order.buyUrl;
+            textEl.textContent = order.buyLabel;
+            textEl.target = "_blank";
+            textEl.rel = "noopener";
+          } else {
+            textEl.href = "sms:+14107010133?&body=" + encodeURIComponent(message);
+            textEl.textContent = "Text to order";
+            textEl.removeAttribute("target");
+            textEl.removeAttribute("rel");
+          }
+          choiceButtons.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", btn.getAttribute("data-choice") === key ? "true" : "false");
+          });
+        }
+
+        choiceButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () { setOrder(btn.getAttribute("data-choice")); });
+        });
+        Array.prototype.forEach.call(document.querySelectorAll("[data-order]"), function (link) {
+          link.addEventListener("click", function () {
+            setOrder(link.getAttribute("data-order"), link.getAttribute("data-message") || undefined);
+          });
+        });
+
+        /* Proof tabs */
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.doc-tabs [role="tab"]'));
+        function selectTab(tab, focus) {
+          tabs.forEach(function (t) {
+            var panel = document.getElementById(t.getAttribute("aria-controls"));
+            var isSelected = t === tab;
+            t.setAttribute("aria-selected", isSelected ? "true" : "false");
+            t.tabIndex = isSelected ? 0 : -1;
+            if (panel) { panel.hidden = !isSelected; }
+          });
+          if (focus) { tab.focus(); }
+        }
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener("click", function () { selectTab(tab, false); });
+          tab.addEventListener("keydown", function (event) {
+            var next = null;
+            if (event.key === "ArrowRight") { next = tabs[(index + 1) % tabs.length]; }
+            else if (event.key === "ArrowLeft") { next = tabs[(index - 1 + tabs.length) % tabs.length]; }
+            else if (event.key === "Home") { next = tabs[0]; }
+            else if (event.key === "End") { next = tabs[tabs.length - 1]; }
+            if (next) { event.preventDefault(); selectTab(next, true); }
+          });
+        });
+
+        /* Estimator */
+        var RATES = {
+          proof: { low: 0.02, high: 0.03, name: "proofreading" },
+          copy: { low: 0.03, high: 0.04, name: "copyediting" },
+          true: { low: 0.04, high: 0.06, name: "the Make-It-True Edit" }
+        };
+        var wordCount = document.getElementById("word-count");
+        var wordRange = document.getElementById("word-range");
+        var amountEl = document.getElementById("estimate-amount");
+        var noteEl = document.getElementById("estimate-note");
+        var estimateOrder = document.getElementById("estimate-order");
+
+        function money(value) {
+          if (Math.round(value) === value) { return "$" + value.toLocaleString("en-US"); }
+          return "$" + value.toFixed(2);
+        }
+        function currentService() {
+          var checked = document.querySelector('input[name="est-service"]:checked');
+          return checked ? checked.value : "true";
+        }
+        function updateEstimate() {
+          var words = parseInt(wordCount.value, 10);
+          if (isNaN(words) || words < 1) { words = 1; }
+          var service = currentService();
+          var rate = RATES[service];
+          var wordsLabel = words.toLocaleString("en-US");
+          if (service === "true" && words <= 1000) {
+            amountEl.textContent = "$49";
+            noteEl.textContent = "The $49 starter covers up to 1,000 words – your " + wordsLabel + " words fit.";
+            estimateOrder.setAttribute("data-order", "starter");
+            estimateOrder.setAttribute("data-message", "Hi V, I want the $49 Make-It-True starter. My document is about " + wordsLabel + " words.");
+          } else {
+            amountEl.textContent = money(words * rate.low) + "–" + money(words * rate.high);
+            noteEl.textContent = wordsLabel + " words of " + rate.name + " at the menu rate. Final price confirmed before work begins.";
+            estimateOrder.setAttribute("data-order", "editing");
+            estimateOrder.setAttribute("data-message", "Hi V, I want " + rate.name + ". My document is about " + wordsLabel + " words.");
+          }
+        }
+        wordCount.addEventListener("input", function () {
+          var words = parseInt(wordCount.value, 10);
+          if (!isNaN(words)) { wordRange.value = Math.min(10000, Math.max(250, words)); }
+          updateEstimate();
+        });
+        wordRange.addEventListener("input", function () {
+          wordCount.value = wordRange.value;
+          updateEstimate();
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('input[name="est-service"]'), function (radio) {
+          radio.addEventListener("change", updateEstimate);
+        });
+        updateEstimate();
+
+        /* Truth Check save and copy */
+        var feedback = document.getElementById("truth-feedback");
+        function checklistItems() {
+          return Array.prototype.map.call(document.querySelectorAll("#truth-list li"), function (li) {
+            return li.textContent.replace(/\s+/g, " ").trim();
+          });
+        }
+        function checklistText() {
+          var lines = ["TRUTH CHECK – Say It Plain", "AI drafts. I make it true. Technical language, said plain.", ""];
+          checklistItems().forEach(function (item) { lines.push("[ ] " + item); });
+          lines.push("");
+          lines.push("Stuck on a line you cannot verify? That is the work. $49 Make-It-True starter, up to 1,000 words – call or text 410.701.0133.");
+          return lines.join("\n");
+        }
+        function checklistHtml() {
+          var items = checklistItems().map(function (item) {
+            var safe = item.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+            return '<li><span class="box" aria-hidden="true"></span><span>' + safe + "</span></li>";
+          }).join("\n");
+          return [
+            "<!doctype html>",
+            '<html lang="en"><head><meta charset="utf-8">',
+            "<title>Truth Check – Say It Plain</title>",
+            "<style>",
+            'body{font-family:"Aptos","Calibri","Segoe UI",system-ui,Arial,sans-serif;color:#17332e;background:#fffaf0;margin:0;padding:32px 20px;line-height:1.55}',
+            "main{max-width:720px;margin:0 auto;background:#ffffff;border:1px solid #d8e2d9;border-top:6px solid #f0a832;border-radius:20px;padding:36px 40px}",
+            "h1{color:#12473f;margin:0 0 4px;font-size:34px;letter-spacing:-0.02em}",
+            ".sub{color:#935500;font-weight:700;margin:0 0 18px}",
+            "ul{list-style:none;margin:0;padding:0}",
+            "li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid #e6eee7}",
+            ".box{flex:0 0 auto;width:20px;height:20px;margin-top:3px;border:2px solid #5f9e73;border-radius:5px;background:#fff}",
+            ".foot{margin:20px 0 0;color:#425c54}",
+            ".foot strong{color:#12473f}",
+            "@media print{body{background:#fff;padding:0}main{border:none;padding:8px 4px}}",
+            "</style></head><body><main>",
+            "<h1>Truth Check</h1>",
+            '<p class="sub">Say It Plain – AI drafts. I make it true.</p>',
+            "<ul>", items, "</ul>",
+            '<p class="foot">Stuck on a line you cannot verify? That is the work. <strong>$49 Make-It-True starter, up to 1,000 words – call or text 410.701.0133.</strong></p>',
+            "</main></body></html>"
+          ].join("\n");
+        }
+        document.getElementById("save-checklist").addEventListener("click", function () {
+          var blob = new Blob([checklistHtml()], { type: "text/html;charset=utf-8" });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = "say-it-plain-truth-check.html";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          feedback.textContent = "Saved. Open the file to print it, or share it as is.";
+        });
+        document.getElementById("copy-checklist").addEventListener("click", function () {
+          var text = checklistText();
+          function done() { feedback.textContent = "Copied. Paste it anywhere – a note, an email, a message."; }
+          function fallback() {
+            var area = document.createElement("textarea");
+            area.value = text;
+            area.setAttribute("readonly", "");
+            area.style.position = "absolute";
+            area.style.left = "-9999px";
+            document.body.appendChild(area);
+            area.select();
+            try { document.execCommand("copy"); done(); }
+            catch (err) { feedback.textContent = "Copy did not work here. Use Save the checklist instead."; }
+            document.body.removeChild(area);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else { fallback(); }
+        });
+      })();
+    </script>
+  </body>
+</html>
